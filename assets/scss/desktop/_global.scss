@@ -296,3 +296,14 @@ main{
     width: 125px !important;
     line-height: 0;
 }
+
+.section--hidden {
+  opacity: 0;
+//   transform: translateY(8rem);
+//   transition: all 1s;
+}
+
+section{
+    transition: all  1.5s;
+    transition-delay: .4s;
+}

@@ -185,6 +185,13 @@ section {
   width: 125px !important;
   line-height: 0; }
 
+.section--hidden {
+  opacity: 0; }
+
+section {
+  transition: all  1.5s;
+  transition-delay: .4s; }
+
 html[lang="el"] .cover-video .cover-heading h2 {
   font-size: 4rem;
   width: 65%;

@@ -30,7 +30,7 @@
 	</div>
 
 	<main id="primary" class="site-main">
-		<section class="budges">
+		<section class="budges ">
 			<div class="budge">
 				<div class="icon-wraper">
 					<i class="fa-solid fa-users"></i>
@@ -65,7 +65,7 @@
 			</div>
 		</section>
 
-		<section class="about-intro">
+		<section class="about-intro reveal section--hidden">
 			<div class="about-intro__wraper">
 				<div class="about-intro__left">
 					<img class="img-sm" src="<?php echo get_template_directory_uri(); ?>/assets/imgs/computers/img1.jpg" alt="">
@@ -93,7 +93,7 @@
 
 		</section>
 
-		<section class="services">
+		<section class="services reveal section--hidden">
 			<h3>My Services</h3>
 			<p class="services-intro-par">I provide reliable IT support including virus removal, Windows installation, hardware cleaning/replacement, upgrades, and fast remote troubleshooting—keeping your devices secure, stable, and running at peak performance.</p>
 			<div class="services__wraper">
@@ -140,7 +140,7 @@
 			<a href="<?php echo esc_url( home_url('/services/') ); ?>" class="btn-secondary services__view-more">View More</a>
 		</section>
 
-		<section class="workflow">
+		<section class="workflow reveal section--hidden">
 			<h3 class="workflow__heading">My Working Cycle</h3>
 			<div class="workflow__wraper">
 				<div class="workflow__step workflow__step--1">
@@ -184,7 +184,7 @@
 			</div>
 		</section>
 
-		<section class="blog-hm">
+		<section class="blog-hm reveal section--hidden">
 			<h3 class="blog-hm_main-heading">Latest News & Blog</h3>
 			<p class="blog-hm__intro">Welcome to my techie blog, where I share practical tutorials, honest reviews, and troubleshooting tips to help you build, fix, and optimize your tech with confidence. Whether you’re a beginner or a power user, you’ll find clear guides and real-world solutions you can use right away.</p>
 			
@@ -264,11 +264,11 @@
 			<a href="<?php echo esc_url( home_url('/blog/') ); ?>" class="more-posts">All Articles</a>
 		</section>
 
-		<section class="call-to-action">
+		<section class="call-to-action reveal section--hidden">
 			<h3>Ready to get started?</h3>
 			<p>Need help with your device or have a question about a tech issue? Send me a message with what you’re facing, and I’ll get back to you with the next steps and a clear solution. Contact me today and let’s get your tech running smoothly again.</p>
 		</section>
-		<section id="contact" class="contact">
+		<section id="contact" class="contact reveal section--hidden">
 			<!-- <h3>Contact Me</h3> -->
 			<div class="contact-wraper">
 				<div class="contact-wraper-left">
